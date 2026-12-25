@@ -2,7 +2,7 @@
 
 Running out costs sales, patients and production time. Over-ordering ties up cash and fills the bin with spoiled stock. StockPilot is a team of agents that reads a business's usage history, forecasts what it will need and warns before anything runs out. It drafts purchase orders that respect case packs, minimum orders, shelf life, storage space and the budget. **The manager approves every order. Nothing is sent to a supplier automatically.**
 
-**Live demo:** _add your Vercel link here_
+**Live demo:** https://stockpilot-sve6.vercel.app
 
 ![Restaurant overview with the morning briefing](docs/screenshots/overview.png)
 
